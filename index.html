@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minhas Tarefas - Gerenciador de Orçamento</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>Minhas Tarefas</h1>
+            <p>Gerencie suas tarefas e calcule o orçamento do projeto</p>
+        </header>
+
+        <section class="card">
+            <h2>Nova Tarefa</h2>
+            <div class="form-group">
+                <label for="taskName">Nome da tarefa</label>
+                <input type="text" id="taskName" placeholder="Ex: Desenvolvimento da homepage">
+            </div>
+            
+            <div class="row">
+                <div class="form-group">
+                    <label for="taskHours">Horas estimadas</label>
+                    <input type="number" id="taskHours" value="8">
+                </div>
+                <div class="form-group">
+                    <label for="taskRate">Valor por hora (R$)</label>
+                    <input type="number" id="taskRate" value="150.00">
+                </div>
+            </div>
+
+            <button id="addBtn">Adicionar Tarefa</button>
+        </section>
+
+        <section class="card">
+            <h2>Lista de Tarefas</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tarefa</th>
+                            <th>Horas</th>
+                            <th>Valor/hora</th>
+                            <th>Total</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody id="taskBody">
+                        </tbody>
+                </table>
+            </div>
+
+            <footer class="summary">
+                <span>Total de horas: <strong id="totalHours">0h</strong></span>
+                <span class="total-price">Total estimado: <strong id="totalPrice">R$ 0,00</strong></span>
+            </footer>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
